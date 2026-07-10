@@ -38,6 +38,7 @@ export function StatBand() {
             <img
               src="/images/statband-visual.png"
               alt="Data streams flowing through a neural network visualization"
+              loading="lazy"
               className="h-full w-full object-cover"
             />
             <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/70 to-transparent" />

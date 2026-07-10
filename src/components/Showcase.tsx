@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type MutableRefObject } from "react";
+import Image from "next/image";
 import { GlassButton } from "./GlassButton";
 import { Reveal } from "./Reveal";
 
@@ -13,16 +14,16 @@ const ORBIT_IMAGES: {
   h: number;
   fallback: string;
 }[] = [
-  { src: "/images/orbit/lab.jpg", alt: "Laboratory research", w: 148, h: 116, fallback: "#193A29" },
+  { src: "/images/orbit/lab.jpg", alt: "Laboratory research", w: 148, h: 116, fallback: "#123449" },
   { src: "/images/orbit/robotics.jpg", alt: "Robotics automation", w: 122, h: 148, fallback: "#1a1a2e" },
   { src: "/images/orbit/finance.jpg", alt: "Financial analytics", w: 168, h: 128, fallback: "#2d1f3d" },
   { src: "/images/orbit/city.jpg", alt: "Urban operations", w: 134, h: 168, fallback: "#0f1724" },
   { src: "/images/orbit/satellite.jpg", alt: "Satellite telemetry", w: 158, h: 118, fallback: "#050816" },
-  { src: "/images/orbit/energy.jpg", alt: "Renewable energy", w: 128, h: 100, fallback: "#193A29" },
+  { src: "/images/orbit/energy.jpg", alt: "Renewable energy", w: 128, h: 100, fallback: "#123449" },
   { src: "/images/orbit/chips.jpg", alt: "Semiconductor supply", w: 176, h: 134, fallback: "#111827" },
   { src: "/images/orbit/datacenter.jpg", alt: "Data infrastructure", w: 110, h: 142, fallback: "#0b1220" },
   { src: "/images/orbit/logistics.jpg", alt: "Global logistics", w: 152, h: 110, fallback: "#1e293b" },
-  { src: "/images/orbit/wind.jpg", alt: "Wind energy", w: 106, h: 132, fallback: "#193A29" },
+  { src: "/images/orbit/wind.jpg", alt: "Wind energy", w: 106, h: 132, fallback: "#123449" },
   { src: "/images/orbit/research.jpg", alt: "Scientific research", w: 184, h: 136, fallback: "#2a1f35" },
   { src: "/images/orbit/aerospace.jpg", alt: "Aerospace systems", w: 124, h: 96, fallback: "#050816" },
 ];
@@ -222,17 +223,15 @@ function OrbitTile({
       ref={(el) => {
         tileRefs.current[index] = el;
       }}
-      className="absolute left-0 top-0 overflow-hidden rounded-lg shadow-[0_10px_30px_rgba(0,0,0,0.14)] will-change-transform"
+      className="absolute left-0 top-0 relative overflow-hidden rounded-lg shadow-[0_10px_30px_rgba(0,0,0,0.14)] will-change-transform"
       style={{ width: img.w, height: img.h, background: failed ? img.fallback : undefined }}
     >
       {!failed && (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img
+        <Image
           src={img.src}
           alt={img.alt}
-          width={img.w}
-          height={img.h}
-          loading="lazy"
+          fill
+          sizes="(max-width: 640px) 50vw, 180px"
           onError={() => setFailed(true)}
           className="h-full w-full object-cover"
         />
@@ -245,14 +244,7 @@ function LayerCard({ layer }: { layer: (typeof LAYERS)[number] }) {
   return (
     <article className="w-[78vw] max-w-[360px] shrink-0 overflow-hidden rounded-2xl bg-white shadow-[0_2px_24px_rgba(0,0,0,0.06)]">
       <div className="relative h-40 w-full overflow-hidden bg-[#1e1530]">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={layer.image}
-          alt=""
-          loading="lazy"
-          className="h-full w-full object-cover"
-          aria-hidden
-        />
+        <Image src={layer.image} alt="" fill sizes="(min-width: 640px) 360px, 78vw" className="h-full w-full object-cover" aria-hidden />
         <span className="absolute bottom-4 left-5 text-[12px] uppercase tracking-[0.14em] text-white/90 drop-shadow-sm">
           {layer.stage}
         </span>

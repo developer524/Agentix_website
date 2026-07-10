@@ -9,6 +9,7 @@ import {
   type MotionValue,
 } from "framer-motion";
 import { useRef, useState, useEffect, type ReactNode } from "react";
+import Image from "next/image";
 
 export type ParallaxImage = {
   src: string;
@@ -45,13 +46,7 @@ function positionClass(index: number) {
 function ParallaxTile({ src, alt, content }: ParallaxImage) {
   return (
     <div className="relative h-[25vh] w-[25vw] overflow-hidden">
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src={src}
-        alt={alt ?? ""}
-        className="h-full w-full object-cover"
-        loading="lazy"
-      />
+      <Image src={src} alt={alt ?? ""} fill sizes="25vw" className="h-full w-full object-cover" />
       {content && (
         <>
           <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 to-black/20" />
@@ -64,33 +59,7 @@ function ParallaxTile({ src, alt, content }: ParallaxImage) {
   );
 }
 
-// Per-card animation configs: [scaleStart, scaleEnd, yStart(vh), yEnd(vh), rotate]
-const CARD_CONFIGS = [
-  { scaleStart: 1, scaleEnd: 4.5, yStart: 0,   yEnd: -18, rotate: -3 },
-  { scaleStart: 1, scaleEnd: 3.5, yStart: 0,   yEnd:  14, rotate:  2 },
-  { scaleStart: 1, scaleEnd: 3.2, yStart: 0,   yEnd: -10, rotate:  4 },
-  { scaleStart: 1, scaleEnd: 2.8, yStart: 0,   yEnd:  20, rotate: -2 },
-];
-
-function ScatterCard({
-  src, alt, content, index, scrollYProgress,
-}: ParallaxImage & { index: number; scrollYProgress: MotionValue<number> }) {
-  const cfg = CARD_CONFIGS[index % CARD_CONFIGS.length];
-  const scale = useTransform(scrollYProgress, [0, 1], [cfg.scaleStart, cfg.scaleEnd]);
-  const y     = useTransform(scrollYProgress, [0, 1], [`${cfg.yStart}vh`, `${cfg.yEnd}vh`]);
-  const rotate = useTransform(scrollYProgress, [0, 0.5, 1], [0, cfg.rotate * 0.4, cfg.rotate]);
-  const posIndex = index + 1;
-  return (
-    <motion.div
-      style={{ scale, y, rotate }}
-      className={`absolute top-0 flex h-full w-full items-center justify-center ${positionClass(posIndex)}`}
-    >
-      <ParallaxTile src={src} alt={alt} content={content} />
-    </motion.div>
-  );
-}
-
-/** Enhanced scatter parallax with scale + Y-translation + rotation per card */
+/** Original zoom parallax — matches provided reference implementation */
 function ScatterParallax({ images }: { images: ParallaxImage[] }) {
   const container = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
@@ -98,29 +67,38 @@ function ScatterParallax({ images }: { images: ParallaxImage[] }) {
     offset: ["start start", "end start"],
   });
 
-  const stickyOpacity = useTransform(scrollYProgress, [0.55, 0.82], [1, 0]);
+  const scale2 = useTransform(scrollYProgress, [0, 1], [1, 2.5]);
+  const scale3 = useTransform(scrollYProgress, [0, 1], [1, 3]);
+  const scale4 = useTransform(scrollYProgress, [0, 1], [1, 4]);
+  const stickyOpacity = useTransform(scrollYProgress, [0.6, 0.85], [1, 0]);
+
+  const scales = [scale4, scale3, scale3, scale2];
   const items = images.slice(0, 4);
 
   return (
-    <div ref={container} className="relative h-[160vh] -mb-[80vh]">
+    <div ref={container} className="relative h-[140vh]">
       <motion.div
         style={{ opacity: stickyOpacity }}
-        className="sticky top-0 z-[1] h-screen overflow-hidden bg-white"
+        className="sticky top-0 z-[1] h-screen overflow-hidden"
       >
-        {items.map(({ src, alt, content }, index) => (
-          <ScatterCard
-            key={index}
-            src={src}
-            alt={alt}
-            content={content}
-            index={index}
-            scrollYProgress={scrollYProgress}
-          />
-        ))}
+        {items.map(({ src, alt, content }, index) => {
+          const scale = scales[index % scales.length];
+          const posIndex = items.length <= 4 ? index + 1 : index;
+
+          return (
+            <motion.div
+              key={index}
+              style={{ scale }}
+              className={`absolute top-0 flex h-full w-full items-center justify-center ${positionClass(posIndex)}`}
+            >
+              <ParallaxTile src={src} alt={alt} content={content} />
+            </motion.div>
+          );
+        })}
       </motion.div>
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-x-0 bottom-0 z-[2] h-[45vh] bg-gradient-to-b from-transparent via-[#120c1c]/40 to-[#120c1c]"
+        className="pointer-events-none absolute inset-x-0 bottom-0 z-[2] h-[45vh] bg-gradient-to-b from-transparent via-[#0a0e1f]/40 to-[#0a0e1f]"
       />
     </div>
   );
@@ -229,13 +207,7 @@ function FocusSlide({
       className="absolute inset-0 flex items-center justify-center will-change-transform"
     >
       <div className="relative h-[min(72vh,680px)] w-[min(88vw,920px)] overflow-hidden rounded-2xl shadow-[0_24px_80px_rgba(0,0,0,0.22)]">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={img.src}
-          alt={img.alt ?? ""}
-          className="h-full w-full object-cover"
-          loading="lazy"
-        />
+        <Image src={img.src} alt={img.alt ?? ""} fill sizes="(min-width: 1024px) 920px, 88vw" className="h-full w-full object-cover" />
         {img.content && (
           <>
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 to-black/20" />
@@ -267,8 +239,7 @@ export function ZoomParallax({
               key={`${img.src}-${index}`}
               className="relative aspect-[4/3] w-full overflow-hidden rounded-xl"
             >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={img.src} alt={img.alt ?? ""} className="h-full w-full object-cover" />
+              <Image src={img.src} alt={img.alt ?? ""} fill sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" className="h-full w-full object-cover" />
               {img.content && (
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent p-4">
                   {img.content}

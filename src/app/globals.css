@@ -9,10 +9,12 @@
   --color-graymid: #929292;
   --color-mineshaft: #212121;
   --color-scorpion: #5c5c5c;
-  --color-mantis: #72ce7b;
-  --color-everglade: #193a29;
+  --color-mantis: #56b6ec;
+  --color-everglade: #123449;
   --color-donkey: #a8927c;
-  --color-cod: #0a0a0a;
+  --color-cod: #0a0e1f;
+  /* deep navy stands in for pure black everywhere on the site */
+  --color-black: #0a0e1f;
   --font-inter: "Inter", ui-sans-serif, system-ui, sans-serif;
 }
 
@@ -27,7 +29,7 @@ html {
 body {
   margin: 0;
   background: #fff;
-  color: #000;
+  color: #0a0e1f;
   font-family: var(--font-inter);
   font-weight: 400;
   -webkit-font-smoothing: antialiased;
@@ -36,7 +38,7 @@ body {
 }
 
 .dark body {
-  background: #000;
+  background: #0a0e1f;
   color: #f5f5f7;
 }
 
@@ -65,19 +67,19 @@ body {
   letter-spacing: -0.015em;
 }
 
-/* keynote-style gradient text in the WomoLabs palette: minty silvers and
-   deep emeralds flowing slowly through the glyphs */
+/* keynote-style gradient text in the WomoLabs palette: silvery whites and
+   deep skies flowing slowly through the glyphs */
 .text-aurora {
   background-image: linear-gradient(
     105deg,
-    #e2f6ea 0%,
-    #96dcb4 14%,
-    #2e9e6b 30%,
-    #7be5c8 45%,
-    #1f8f7a 60%,
-    #a5dcc2 74%,
-    #46c08e 87%,
-    #eafaf1 100%
+    #e3f2fd 0%,
+    #90caf9 14%,
+    #1e88e5 30%,
+    #64b5f6 45%,
+    #1565c0 60%,
+    #90caf9 74%,
+    #42a5f5 87%,
+    #e8f4fd 100%
   );
   background-size: 250% auto;
   -webkit-background-clip: text;
@@ -88,10 +90,10 @@ body {
 .text-aurora-soft {
   background-image: linear-gradient(
     100deg,
-    #bfe8d2 0%,
-    #6cc79b 35%,
-    #8fe0cd 65%,
-    #b0dfc6 100%
+    #bbdefb 0%,
+    #42a5f5 35%,
+    #90caf9 65%,
+    #c5e1fc 100%
   );
   background-size: 220% auto;
   -webkit-background-clip: text;
@@ -212,7 +214,7 @@ main > .stack-card:first-of-type,
 }
 
 .btn-black {
-  background: #000;
+  background: #0a0e1f;
   color: #fff;
 }
 
@@ -222,7 +224,7 @@ main > .stack-card:first-of-type,
 
 .btn-white {
   background: #fff;
-  color: #000;
+  color: #0a0e1f;
   border-radius: 6px;
 }
 
@@ -237,13 +239,13 @@ main > .stack-card:first-of-type,
 }
 
 .btn-outline:hover {
-  border-color: #000;
-  color: #000;
+  border-color: #0a0e1f;
+  color: #0a0e1f;
 }
 
 .btn-chip {
   background: #fff;
-  color: #000;
+  color: #0a0e1f;
   border-radius: 6px;
   padding: 0.4rem 0.9rem;
   font-size: 0.8rem;
@@ -375,9 +377,9 @@ main > .stack-card:first-of-type,
 
 .footer-gradient {
   background:
-    radial-gradient(ellipse 80% 60% at 20% 0%, rgba(139, 92, 246, 0.18), transparent 55%),
-    radial-gradient(ellipse 60% 50% at 90% 20%, rgba(164, 93, 131, 0.14), transparent 50%),
-    linear-gradient(165deg, #120c1c 0%, #1e1530 38%, #161022 100%);
+    radial-gradient(ellipse 80% 60% at 18% 0%, rgba(255, 255, 255, 0.6), transparent 56%),
+    radial-gradient(ellipse 68% 54% at 90% 18%, rgba(14, 165, 233, 0.24), transparent 52%),
+    linear-gradient(165deg, #e0f2fe 0%, #bae6fd 42%, #7dd3fc 100%);
 }
 
 /* ---------- rotating word ---------- */
@@ -423,7 +425,7 @@ main > .stack-card:first-of-type,
 }
 
 .dark .brief-stage {
-  background: #000;
+  background: #0a0e1f;
 }
 
 .brief-chapter {
@@ -586,7 +588,7 @@ main > .stack-card:first-of-type,
 }
 
 .carousel-btn:hover {
-  background: #000;
+  background: #0a0e1f;
   color: #fff;
 }
 
@@ -729,7 +731,7 @@ main > .stack-card:first-of-type,
 /* ---------- dark mode surface overrides ---------- */
 
 .dark .bg-white {
-  background-color: #000 !important;
+  background-color: #0a0e1f !important;
 }
 
 .dark .bg-\[\#fafafa\] {
@@ -769,11 +771,11 @@ main > .stack-card:first-of-type,
 
 .dark .carousel-btn:hover {
   background: #f5f5f7;
-  color: #000;
+  color: #0a0e1f;
 }
 
 .dark ::-webkit-scrollbar-track {
-  background: #000;
+  background: #0a0e1f;
 }
 
 .dark ::-webkit-scrollbar-thumb {

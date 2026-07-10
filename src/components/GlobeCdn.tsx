@@ -246,11 +246,11 @@ export function GlobeCdn({
           </div>
           <span style={{
             fontFamily: "monospace", fontSize: "0.55rem",
-            color: dark ? "#34d399" : "#000",
-            background: dark ? "rgba(0,0,0,0.75)" : "#fff",
+            color: dark ? "#56b6ec" : "#0a0e1f",
+            background: dark ? "rgba(10,14,31,0.75)" : "#fff",
             padding: "2px 6px", borderRadius: 3,
             letterSpacing: "0.05em", whiteSpace: "nowrap" as const,
-            boxShadow: dark ? "0 0 8px rgba(52,211,153,0.25)" : "0 1px 3px rgba(0,0,0,0.2)",
+            boxShadow: dark ? "0 0 8px rgba(86,182,236,0.25)" : "0 1px 3px rgba(0,0,0,0.2)",
           }}>{m.region}</span>
         </div>
       ))}
@@ -265,8 +265,8 @@ export function GlobeCdn({
             translate: "-50% 0",
             fontFamily: "monospace",
             fontSize: "0.5rem",
-            color: dark ? "#34d399" : "#fff",
-            background: dark ? "rgba(0,0,0,0.8)" : "#000",
+            color: dark ? "#56b6ec" : "#fff",
+            background: dark ? "rgba(10,14,31,0.8)" : "#0a0e1f",
             padding: "3px 8px",
             borderRadius: 4,
             whiteSpace: "nowrap" as const,
@@ -274,10 +274,10 @@ export function GlobeCdn({
             opacity: `var(--cobe-visible-arc-${t.id}, 0)`,
             filter: `blur(calc((1 - var(--cobe-visible-arc-${t.id}, 0)) * 8px))`,
             transition: "opacity 0.3s, filter 0.3s",
-            boxShadow: dark ? "0 0 10px rgba(52,211,153,0.2)" : undefined,
+            boxShadow: dark ? "0 0 10px rgba(86,182,236,0.2)" : undefined,
           }}
         >
-          {t.value}k req/s
+          {t.value}k signals/s
         </div>
       ))}
     </div>

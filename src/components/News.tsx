@@ -3,7 +3,6 @@ import { ZoomParallax, type ParallaxImage } from "./ZoomParallax";
 
 type Card = {
   label: string;
-  source: string;
   category: string;
   chipColor: string;
   img: string;
@@ -13,15 +12,13 @@ type Card = {
 const CARDS: Card[] = [
   {
     label: "Decisions at scale",
-    source: "Wayve",
     category: "Autonomy",
-    chipColor: "#72CE7B",
+    chipColor: "#56B6EC",
     img: "/images/news/autonomy.jpg",
     alt: "City street seen from an autonomous vehicle's perspective",
   },
   {
     label: "One model, many tasks",
-    source: "DreamerV3",
     category: "Research",
     chipColor: "#5B768E",
     img: "/images/news/research.jpg",
@@ -29,7 +26,6 @@ const CARDS: Card[] = [
   },
   {
     label: "Build once, reuse",
-    source: "NVIDIA Cosmos",
     category: "Platform",
     chipColor: "#AD855B",
     img: "/images/news/platform.jpg",
@@ -37,7 +33,6 @@ const CARDS: Card[] = [
   },
   {
     label: "Risk before exposure",
-    source: "JPMorgan Chase",
     category: "Enterprise",
     chipColor: "#A45D83",
     img: "/images/news/enterprise.jpg",
@@ -56,9 +51,6 @@ function CardOverlay({ card }: { card: Card }) {
         <h3 className="font-heading text-3xl leading-[1.1] text-white sm:text-4xl lg:text-[42px]">
           {card.label}
         </h3>
-        <p className="mt-2 font-mono text-[12px] uppercase tracking-[0.14em] text-white/55 sm:text-[13px]">
-          {card.source}
-        </p>
       </div>
     </>
   );

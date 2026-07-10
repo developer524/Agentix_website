@@ -28,6 +28,7 @@ export function Cta() {
               <img
                 src="/images/cta-visual.png"
                 alt="Team reviewing AI dashboards in a modern office"
+                loading="lazy"
                 className="h-full w-full object-cover"
               />
             </div>

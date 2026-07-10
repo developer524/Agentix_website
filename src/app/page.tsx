@@ -5,7 +5,6 @@ import { Footer } from "@/components/Footer";
 import { Stack } from "@/components/Stack";
 import { GlobeSection } from "@/components/GlobeSection";
 import { ZoomReveal } from "@/components/ZoomReveal";
-import { WomoBrief } from "@/components/WomoBrief";
 
 export default function Home() {
   return (
@@ -21,9 +20,6 @@ export default function Home() {
       <ZoomReveal />
 
       <div className="relative z-[4]">
-        <div className="bg-white dark:bg-black">
-          <WomoBrief />
-        </div>
         <News />
         <Footer />
       </div>

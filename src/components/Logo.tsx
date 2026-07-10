@@ -11,6 +11,7 @@ export function Logo({ size = 28, className = "" }: LogoProps) {
       alt=""
       width={size}
       height={size}
+      loading="eager"
       className={`rounded-[22%] ${className}`}
       aria-hidden
     />

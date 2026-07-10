@@ -1,17 +1,16 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { GlassButton } from "./GlassButton";
 import { Logo } from "./Logo";
 import { ThemeToggle } from "./ThemeToggle";
 
 const NAV_LINKS = [
-  { label: "What WoMo is", href: "#what-womo-is" },
-  { label: "Why it matters", href: "#why-it-matters" },
-  { label: "How it works", href: "#how-it-works" },
-  { label: "Who it's for", href: "#who-its-for" },
-  { label: "What it replaces", href: "#what-it-replaces" },
-  { label: "Proof", href: "#resources" },
+  { label: "Platform", href: "/how-it-works#what-womo-is" },
+  { label: "How it works", href: "/how-it-works" },
+  { label: "Solutions", href: "/how-it-works#who-its-for" },
+  { label: "Proof", href: "/#resources" },
 ];
 
 export function Header() {
@@ -52,22 +51,22 @@ export function Header() {
       }`}
     >
       <div className="container-x flex h-[72px] items-center justify-between gap-8">
-        <a href="#" className="flex shrink-0 items-center gap-2.5">
+        <Link href="/" className="flex shrink-0 items-center gap-2.5">
           <Logo size={30} />
           <span className="text-[17px] font-medium tracking-tight dark:text-[#f5f5f7]">
             WoMo
           </span>
-        </a>
+        </Link>
 
-        <nav className="hidden flex-1 items-center gap-5 md:flex">
+        <nav className="hidden flex-1 items-center gap-7 md:flex">
           {NAV_LINKS.map((link) => (
-            <a
+            <Link
               key={link.label}
               href={link.href}
-              className="text-[13px] text-black transition-opacity hover:opacity-60 dark:text-[#f5f5f7]"
+              className="text-[14px] text-black transition-opacity hover:opacity-60 dark:text-[#f5f5f7]"
             >
               {link.label}
-            </a>
+            </Link>
           ))}
         </nav>
 
@@ -76,7 +75,7 @@ export function Header() {
           <GlassButton href="#" variant="ghost" showArrow={false}>
             Log in
           </GlassButton>
-          <GlassButton href="mailto:contact@womolabs.ai" variant="light">
+          <GlassButton href="mailto:hello@womolabs.com" variant="light">
             Request a briefing
           </GlassButton>
         </div>
@@ -106,16 +105,16 @@ export function Header() {
         <div className="border-t border-black/10 bg-white dark:border-white/10 dark:bg-[#1c1c1e] md:hidden">
           <nav className="container-x flex flex-col gap-4 py-6">
             {NAV_LINKS.map((link) => (
-              <a
+              <Link
                 key={link.label}
                 href={link.href}
                 onClick={() => setMenuOpen(false)}
                 className="text-base dark:text-[#f5f5f7]"
               >
                 {link.label}
-              </a>
+              </Link>
             ))}
-            <GlassButton href="mailto:contact@womolabs.ai" variant="light" className="mt-2 w-fit">
+            <GlassButton href="mailto:hello@womolabs.com" variant="light" className="mt-2 w-fit">
               Request a briefing
             </GlassButton>
           </nav>

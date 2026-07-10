@@ -2,6 +2,7 @@
 
 import { useRef, type ReactNode } from "react";
 import { motion, useScroll, useTransform, useInView } from "framer-motion";
+import Image from "next/image";
 import { Reveal } from "./Reveal";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
@@ -59,8 +60,7 @@ function PhotoPanel({
 
   return (
     <div className="brief-photo relative aspect-[4/5] overflow-hidden rounded-2xl sm:aspect-[5/4] lg:aspect-[4/3]">
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={src} alt={alt} className="h-full w-full object-cover" loading="lazy" />
+      <Image src={src} alt={alt} fill sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw" className="h-full w-full object-cover" />
       <div className={`absolute inset-0 bg-gradient-to-t ${dims[dim]}`} />
       <div className="absolute inset-x-0 bottom-0 p-6 sm:p-8">
         <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-white/55">{sublabel}</p>
@@ -71,10 +71,20 @@ function PhotoPanel({
 }
 
 function WhatWomoIs() {
+  const cards = [
+    { stat: "Buy", line: "Before the shortage", img: "/images/orbit/logistics.jpg" },
+    { stat: "Price", line: "Ahead of demand", img: "/images/news/autonomy.jpg" },
+    { stat: "Hedge", line: "Before exposure lands", img: "/images/orbit/finance.jpg" },
+    { stat: "Allocate", line: "Toward what's next", img: "/images/orbit/city.jpg" },
+  ];
+  // duplicate the set so the marquee can loop seamlessly
+  const loop = [...cards, ...cards];
+
   return (
     <ChapterShell id="what-womo-is" index={0}>
       <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
         <Reveal>
+          <p className="text-[12px] uppercase tracking-[0.18em] text-mineshaft">What WoMo is</p>
           <h2 className="font-heading mt-4 max-w-lg text-3xl leading-[1.12] text-black sm:text-[42px] dark:text-[#f5f5f7]">
             Radar for your market — not a rear-view mirror.
           </h2>
@@ -104,45 +114,36 @@ function WhatWomoIs() {
           </Reveal>
         </div>
       </div>
-    </ChapterShell>
-  );
-}
 
-function WhyItMatters() {
-  const cards = [
-    { stat: "Buy", line: "Before the shortage", img: "/images/orbit/logistics.jpg" },
-    { stat: "Price", line: "Ahead of demand", img: "/images/news/autonomy.jpg" },
-    { stat: "Hedge", line: "Before exposure lands", img: "/images/orbit/finance.jpg" },
-    { stat: "Allocate", line: "Toward what's next", img: "/images/orbit/city.jpg" },
-  ];
-
-  return (
-    <ChapterShell id="why-it-matters" index={1} tone="muted">
-      <Reveal>
+      <Reveal delay={120}>
+        <p className="mt-20 text-[12px] uppercase tracking-[0.18em] text-mineshaft sm:mt-28">Why it matters</p>
         <h2 className="font-heading mt-4 max-w-xl text-3xl leading-[1.12] text-black sm:text-[42px] dark:text-[#f5f5f7]">
           Timing is the entire game at scale.
         </h2>
       </Reveal>
 
-      <div className="mt-12 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-        {cards.map((c, i) => (
-          <Reveal key={c.stat} delay={i * 70}>
-            <article className="brief-stat-card group relative overflow-hidden rounded-2xl">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
+      <div className="layer-marquee mt-12 -mx-[clamp(1.25rem,3vw,2.5rem)] overflow-hidden">
+        <div className="layer-marquee-track flex gap-3 px-[clamp(1.25rem,3vw,2.5rem)]">
+          {loop.map((c, i) => (
+            <article
+              key={`${c.stat}-${i}`}
+              className="brief-stat-card group relative h-[220px] w-[78vw] max-w-[320px] shrink-0 overflow-hidden rounded-2xl sm:h-[260px]"
+            >
+              <Image
                 src={c.img}
                 alt=""
+                fill
+                sizes="(min-width: 640px) 320px, 78vw"
                 className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-                loading="lazy"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/45 to-black/20" />
-              <div className="relative flex min-h-[220px] flex-col justify-end p-5 sm:min-h-[260px] sm:p-6">
+              <div className="relative flex h-full flex-col justify-end p-5 sm:p-6">
                 <p className="font-heading text-3xl text-white">{c.stat}</p>
                 <p className="mt-1 text-[13px] text-white/75">{c.line}</p>
               </div>
             </article>
-          </Reveal>
-        ))}
+          ))}
+        </div>
       </div>
     </ChapterShell>
   );
@@ -159,9 +160,10 @@ function HowItWorks() {
   ];
 
   return (
-    <ChapterShell id="how-it-works" index={2}>
+    <ChapterShell id="how-it-works" index={1}>
       <div className="grid items-start gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
         <Reveal>
+          <p className="text-[12px] uppercase tracking-[0.18em] text-mineshaft">How it works</p>
           <h2 className="font-heading mt-4 text-3xl leading-[1.12] text-black sm:text-[42px] dark:text-[#f5f5f7]">
             Three steps.
             <br />
@@ -186,8 +188,7 @@ function HowItWorks() {
                 {step.num}
               </span>
               <div className="relative col-span-2 h-24 overflow-hidden rounded-xl sm:col-span-1 sm:h-[88px]">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={step.img} alt="" className="h-full w-full object-cover" loading="lazy" />
+                <Image src={step.img} alt="" fill sizes="(min-width: 640px) 140px, 100vw" className="h-full w-full object-cover" />
               </div>
               <h3 className="col-span-2 font-heading text-lg text-black dark:text-[#f5f5f7] sm:col-span-1 sm:text-xl">
                 {step.title}
@@ -225,8 +226,9 @@ function WhoItsFor() {
   ];
 
   return (
-    <ChapterShell id="who-its-for" index={3} tone="muted">
+    <ChapterShell id="who-its-for" index={2} tone="muted">
       <Reveal>
+        <p className="text-[12px] uppercase tracking-[0.18em] text-mineshaft">Who it&apos;s for</p>
         <h2 className="font-heading mt-4 max-w-lg text-3xl leading-[1.12] text-black sm:text-[42px] dark:text-[#f5f5f7]">
           Where being early is worth billions.
         </h2>
@@ -237,8 +239,7 @@ function WhoItsFor() {
           <Reveal key={p.role} delay={i * 60}>
             <article className="flex overflow-hidden rounded-2xl border border-black/[0.06] bg-white dark:border-white/10 dark:bg-[#1c1c1e]">
               <div className="relative w-[38%] min-w-[120px] shrink-0">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={p.img} alt="" className="absolute inset-0 h-full w-full object-cover" loading="lazy" />
+                <Image src={p.img} alt="" fill sizes="(min-width: 640px) 19vw, 38vw" className="absolute inset-0 h-full w-full object-cover" />
               </div>
               <div className="flex flex-col justify-center px-5 py-6 sm:px-7">
                 <p className="font-heading text-lg text-black dark:text-[#f5f5f7]">{p.role}</p>
@@ -252,74 +253,12 @@ function WhoItsFor() {
   );
 }
 
-function WhatItReplaces() {
-  const cols = [
-    { label: "Business intelligence", hit: "What happened", miss: "What's next", active: false },
-    { label: "LLM assistants", hit: "What can be said", miss: "Grounded odds", active: false },
-    { label: "WoMo", hit: "Live market state", miss: "Forward scenarios", active: true },
-  ];
-
-  return (
-    <ChapterShell id="what-it-replaces" index={4} tone="muted">
-      <div className="grid items-end gap-10 lg:grid-cols-2 lg:gap-16">
-        <Reveal>
-          <h2 className="font-heading mt-4 text-3xl leading-[1.12] text-black sm:text-[42px] dark:text-[#f5f5f7]">
-            The stale report.
-            <br />
-            The gut call.
-          </h2>
-        </Reveal>
-
-        <div className="grid gap-3">
-          {cols.map((c, i) => (
-            <Reveal key={c.label} delay={i * 80}>
-              <div
-                className={`rounded-2xl border px-5 py-5 sm:px-6 sm:py-6 ${
-                  c.active
-                    ? "border-everglade bg-everglade text-white"
-                    : "border-black/[0.06] bg-white text-black dark:border-white/10 dark:bg-[#1c1c1e] dark:text-[#f5f5f7]"
-                }`}
-              >
-                <p className="font-heading text-lg">{c.label}</p>
-                <div className="mt-3 flex flex-wrap gap-2">
-                  <span
-                    className={`rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-wider ${
-                      c.active ? "bg-white/15 text-white" : "bg-[#f5f5f7] text-mineshaft dark:bg-[#2c2c2e]"
-                    }`}
-                  >
-                    {c.hit}
-                  </span>
-                  <span
-                    className={`rounded-full px-3 py-1 font-mono text-[10px] uppercase tracking-wider ${
-                      c.active ? "bg-white text-everglade" : "bg-black/[0.04] text-scorpion dark:bg-white/10"
-                    }`}
-                  >
-                    {c.miss}
-                  </span>
-                </div>
-              </div>
-            </Reveal>
-          ))}
-        </div>
-      </div>
-
-      <Reveal delay={160}>
-        <div className="mt-20 text-center">
-          <p className="text-purple-aurora font-heading text-2xl sm:text-[34px]">WoMo. See the next move.</p>
-        </div>
-      </Reveal>
-    </ChapterShell>
-  );
-}
-
 export function WomoBrief() {
   return (
     <div className="brief-stage stack-card stack-reveal-edge border-t border-black/[0.06] dark:border-white/[0.08]">
       <WhatWomoIs />
-      <WhyItMatters />
       <HowItWorks />
       <WhoItsFor />
-      <WhatItReplaces />
     </div>
   );
 }

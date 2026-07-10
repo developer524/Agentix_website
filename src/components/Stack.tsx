@@ -38,12 +38,18 @@ export function Stack({
   }, []);
 
   return (
-    <div
-      ref={ref}
-      className={`stack-card sticky ${className}`}
-      style={{ zIndex: layer }}
-    >
-      {children}
+    // wrapper scopes the sticky containing block to this section's own
+    // height — without it, the child's containing block is <main> (the
+    // whole page), so it never unsticks and stays pinned over everything
+    // scrolled after it.
+    <div>
+      <div
+        ref={ref}
+        className={`stack-card sticky ${className}`}
+        style={{ zIndex: layer }}
+      >
+        {children}
+      </div>
     </div>
   );
 }

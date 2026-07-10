@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { useInView } from "framer-motion";
 import { GlassButton } from "./GlassButton";
 
 export function Hero() {
@@ -21,6 +22,23 @@ export function Hero() {
     video.addEventListener("canplay", play);
     return () => video.removeEventListener("canplay", play);
   }, [videoFailed]);
+
+  // Pause the background video when the hero card is not in view
+  const inView = useInView(cardRef, { margin: "-20% 0px" });
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+    if (inView && !videoFailed) {
+      video.play().catch(() => {});
+    } else {
+      try {
+        video.pause();
+      } catch {
+        // ignore pause failures
+      }
+    }
+  }, [inView, videoFailed]);
 
   useEffect(() => {
     const card = cardRef.current;
@@ -68,13 +86,14 @@ export function Hero() {
           <img
             src="/images/hero-stars.png"
             alt=""
+            loading="eager"
             aria-hidden
             className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-70"
           />
         ) : (
           <video
             ref={videoRef}
-            src="/videos/hero-loop.mp4"
+            src="/videos/hero-womo.mp4"
             poster="/images/hero-stars.png"
             autoPlay
             muted
@@ -98,7 +117,7 @@ export function Hero() {
         <div
           className="pointer-events-none absolute inset-x-0 bottom-0 h-48"
           style={{
-            background: "linear-gradient(to top, rgba(0,0,0,0.9), transparent)",
+            background: "linear-gradient(to top, rgba(10,14,31,0.9), transparent)",
           }}
         />
 

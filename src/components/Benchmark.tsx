@@ -5,7 +5,7 @@ const CARDS = [
     label: "01 — Observes state",
     title: "A grounded, machine-checkable picture of the business.",
     body: "Maintains the business as it actually is right now: positions, exposures, obligations, inventory, commitments, and counterparties.",
-    accent: "#193A29",
+    accent: "#123449",
   },
   {
     label: "02 — Simulates dynamics",
@@ -49,7 +49,7 @@ export function Benchmark() {
                   <span
                     className="mb-12 inline-block h-16 w-16 rounded-full"
                     style={{
-                      background: `radial-gradient(circle at 35% 35%, ${card.accent}, #000 130%)`,
+                      background: `radial-gradient(circle at 35% 35%, ${card.accent}, #0a0e1f 130%)`,
                     }}
                   />
                   <p className="text-[12px] uppercase tracking-[0.14em] text-scorpion">
