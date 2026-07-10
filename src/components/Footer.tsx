@@ -7,7 +7,6 @@ const PRODUCT_LINKS = [
 ];
 
 const COMPANY_LINKS = [
-  { label: "Careers", href: "mailto:hello@womolabs.com?subject=Careers%20at%20WoMo%20Labs" },
   { label: "Security", href: "#" },
 ];
 
@@ -43,7 +42,7 @@ export function Footer() {
             <span className="text-[#0a0e1f]/25" aria-hidden>
               ·
             </span>
-            <span>San Francisco</span>
+            <span>New York</span>
           </p>
 
           <div className="mt-12 grid gap-10 sm:grid-cols-3 sm:gap-8">

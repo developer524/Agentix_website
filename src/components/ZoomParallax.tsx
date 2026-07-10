@@ -96,10 +96,6 @@ function ScatterParallax({ images }: { images: ParallaxImage[] }) {
           );
         })}
       </motion.div>
-      <div
-        aria-hidden
-        className="pointer-events-none absolute inset-x-0 bottom-0 z-[2] h-[45vh] bg-gradient-to-b from-transparent via-[#0a0e1f]/40 to-[#0a0e1f]"
-      />
     </div>
   );
 }
