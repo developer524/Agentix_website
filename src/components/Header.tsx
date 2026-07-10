@@ -7,7 +7,7 @@ import { Logo } from "./Logo";
 import { ThemeToggle } from "./ThemeToggle";
 
 const NAV_LINKS = [
-  { label: "Platform", href: "/how-it-works#what-womo-is" },
+  { label: "Platform", href: "/how-it-works#what-agentix-is" },
   { label: "How it works", href: "/how-it-works" },
   { label: "Solutions", href: "/how-it-works#who-its-for" },
   { label: "Proof", href: "/#resources" },
@@ -54,7 +54,7 @@ export function Header() {
         <Link href="/" className="flex shrink-0 items-center gap-2.5">
           <Logo size={30} />
           <span className="text-[17px] font-medium tracking-tight dark:text-[#f5f5f7]">
-            WoMo
+            Agentix
           </span>
         </Link>
 
@@ -75,7 +75,7 @@ export function Header() {
           <GlassButton href="#" variant="ghost" showArrow={false}>
             Log in
           </GlassButton>
-          <GlassButton href="mailto:hello@womolabs.com" variant="light">
+          <GlassButton href="mailto:hello@agentix.ai" variant="light">
             Request a briefing
           </GlassButton>
         </div>
@@ -114,7 +114,7 @@ export function Header() {
                 {link.label}
               </Link>
             ))}
-            <GlassButton href="mailto:hello@womolabs.com" variant="light" className="mt-2 w-fit">
+            <GlassButton href="mailto:hello@agentix.ai" variant="light" className="mt-2 w-fit">
               Request a briefing
             </GlassButton>
           </nav>

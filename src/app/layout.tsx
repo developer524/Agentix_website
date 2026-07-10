@@ -12,12 +12,12 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "WoMo | The Enterprise World Model",
+  title: "Agentix | The Enterprise World Model",
   description:
     "Grounded simulation, predictive reasoning, and governed autonomy for organizations ready to move from AI that assists to AI that decides.",
   icons: {
-    icon: "/images/womo-logo.png",
-    apple: "/images/womo-logo.png",
+    icon: "/images/agentix-logo.png",
+    apple: "/images/agentix-logo.png",
   },
 };
 

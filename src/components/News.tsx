@@ -73,7 +73,7 @@ export function News() {
               The category is here.
             </h2>
             <p className="mt-4 max-w-lg text-[15px] text-mineshaft">
-              WoMo brings it to the enterprise.
+              Agentix brings it to the enterprise.
             </p>
           </Reveal>
         </div>

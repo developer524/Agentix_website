@@ -18,7 +18,7 @@ export function Cta() {
               narrator.
             </p>
             <GlassButton href="#" variant="light" className="mt-10">
-              Talk to the team about the WoMo Labs World Model
+              Talk to the team about the Agentix World Model
             </GlassButton>
           </Reveal>
 

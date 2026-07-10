@@ -126,7 +126,7 @@ export function Hero() {
           className="relative mx-auto flex w-full max-w-5xl flex-1 flex-col items-center justify-center px-6 py-16 text-center will-change-transform sm:py-20"
         >
           <p className="text-[14px] uppercase tracking-[0.2em] text-white/50">
-            <span className="text-white/70">WoMo</span>
+            <span className="text-white/70">Agentix</span>
             <span className="mx-2 text-white/30">·</span>
             World Oracle for Modern Organizations
           </p>
@@ -142,15 +142,15 @@ export function Hero() {
           </p>
 
           <p className="mt-6 max-w-2xl text-pretty text-[15px] leading-relaxed text-silver sm:text-[16px]">
-            WoMo shows you your market&apos;s next move before it happens — with the odds attached — so you
+            Agentix shows you your market&apos;s next move before it happens — with the odds attached — so you
             act one step ahead instead of one step behind.
           </p>
 
           <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
-            <GlassButton href="mailto:contact@womolabs.ai" variant="dark">
+            <GlassButton href="mailto:contact@agentix.ai" variant="dark">
               Talk to us
             </GlassButton>
-            <GlassButton href="#what-womo-is" variant="dark">
+            <GlassButton href="#what-agentix-is" variant="dark">
               Learn more
             </GlassButton>
           </div>
