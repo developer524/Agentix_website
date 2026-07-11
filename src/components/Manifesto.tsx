@@ -41,7 +41,7 @@ export function Manifesto() {
       <div className="mx-auto max-w-[1440px]">
         <Reveal>
           <p className="text-center text-[12px] uppercase tracking-[0.18em] text-mineshaft">
-            The adoption path — reports to governed action
+            The adoption path: reports to governed action
           </p>
         </Reveal>
 

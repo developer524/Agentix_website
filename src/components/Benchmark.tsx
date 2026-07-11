@@ -2,21 +2,21 @@ import { Reveal } from "./Reveal";
 
 const CARDS = [
   {
-    label: "01 — Observes state",
+    label: "01  Observes state",
     title: "A grounded, machine-checkable picture of the business.",
     body: "Maintains the business as it actually is right now: positions, exposures, obligations, inventory, commitments, and counterparties.",
     accent: "#123449",
   },
   {
-    label: "02 — Simulates dynamics",
+    label: "02  Simulates dynamics",
     title: "How that state evolves under decisions, shocks, and time.",
-    body: "Uses both learned patterns and hard rules — like accounting identities and contractual triggers — to model what happens next.",
+    body: "Uses both learned patterns and hard rules, like accounting identities and contractual triggers, to model what happens next.",
     accent: "#79648C",
   },
   {
-    label: "03 — Plans over actions",
+    label: "03  Plans over actions",
     title: "Rehearse a decision thousands of times before it goes live.",
-    body: "Agents test a decision inside the model before it ever touches a live system — so the business can trust it enough to act, not just advise.",
+    body: "Agents test a decision inside the model before it ever touches a live system, so the business can trust it enough to act, not just advise.",
     accent: "#A45D83",
   },
 ];
@@ -36,8 +36,8 @@ export function Benchmark() {
             </h2>
             <p className="mt-6 max-w-2xl text-[15.5px] leading-[1.7] text-mineshaft">
               It does three things a chatbot or dashboard cannot. It is not a
-              bigger language model, and it is not a conventional BI dashboard —
-              it is the layer that lets automation rehearse a decision before
+              bigger language model, and it is not a conventional BI dashboard.
+              It is the layer that lets automation rehearse a decision before
               it reaches production.
             </p>
           </Reveal>

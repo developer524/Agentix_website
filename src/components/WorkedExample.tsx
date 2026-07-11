@@ -7,7 +7,7 @@ const STEPS: { label: string; text: string }[] = [
   },
   {
     label: "The simulation",
-    text: "It runs the delay forward through demand, inventory, and shipping thousands of times under normal variation — the chance of missing a customer commitment rises from 3% to 22%.",
+    text: "It runs the delay forward through demand, inventory, and shipping thousands of times under normal variation. The chance of missing a customer commitment rises from 3% to 22%.",
   },
   {
     label: "The options",

@@ -206,7 +206,7 @@ export function ImpactGraph() {
   );
 }
 
-const ROTATING_WORDS = ["Winning Outcomes", "Measurable Output", "Governed Action"];
+const ROTATING_WORDS = ["Market Intelligence", "Risk Detection", "Signal Analysis"];
 
 function GreenRotatingWord() {
   const [index, setIndex] = useState(0);

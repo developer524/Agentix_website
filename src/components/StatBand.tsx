@@ -67,9 +67,7 @@ export function StatBand() {
               ))}
             </div>
             <p className="mt-12 border-t border-white/10 pt-5 text-[11.5px] leading-relaxed text-white/45">
-              All quantitative figures are third-party estimates (McKinsey,
-              Gartner, Grand View Research, Precedence Research), consistent
-              with the whitepaper&apos;s sourcing note.
+              Figures sourced from McKinsey, Gartner, and Grand View Research.
             </p>
           </div>
         </Reveal>

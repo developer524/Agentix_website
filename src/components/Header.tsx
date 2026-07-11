@@ -72,7 +72,7 @@ export function Header() {
 
         <div className="hidden items-center gap-3 md:flex">
           <ThemeToggle />
-          <GlassButton href="#" variant="ghost" showArrow={false}>
+          <GlassButton href="/login" variant="ghost" showArrow={false}>
             Log in
           </GlassButton>
           <GlassButton href="mailto:hello@agentix.ai" variant="light">

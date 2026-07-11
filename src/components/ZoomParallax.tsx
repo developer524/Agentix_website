@@ -45,7 +45,7 @@ function positionClass(index: number) {
 
 function ParallaxTile({ src, alt, content }: ParallaxImage) {
   return (
-    <div className="relative h-[25vh] w-[25vw] overflow-hidden">
+    <div className="relative h-[25vh] w-[25vw] overflow-hidden rounded-2xl">
       <Image src={src} alt={alt ?? ""} fill sizes="25vw" className="h-full w-full object-cover" />
       {content && (
         <>

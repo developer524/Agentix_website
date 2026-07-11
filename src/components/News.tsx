@@ -48,7 +48,7 @@ function CardOverlay({ card }: { card: Card }) {
         {card.category}
       </span>
       <div>
-        <h3 className="font-heading text-3xl leading-[1.1] text-white sm:text-4xl lg:text-[42px]">
+        <h3 className="font-card-serif text-3xl leading-[1.1] text-white sm:text-4xl lg:text-[42px]">
           {card.label}
         </h3>
       </div>
@@ -68,12 +68,12 @@ export function News() {
       <div className="bg-white px-6 pt-16 dark:bg-black sm:px-12 sm:pt-20">
         <div className="mx-auto max-w-[1440px]">
           <Reveal>
-            <p className="text-[12px] uppercase tracking-[0.18em] text-mineshaft">Proof</p>
+            <p className="text-[12px] uppercase tracking-[0.18em] text-mineshaft">Research</p>
             <h2 className="font-heading mt-5 text-3xl leading-[1.15] text-black sm:text-[42px] dark:text-[#f5f5f7]">
-              The category is here.
+              Grounded in real-world data.
             </h2>
             <p className="mt-4 max-w-lg text-[15px] text-mineshaft">
-              Agentix brings it to the enterprise.
+              Enterprise-grade AI backed by published research and validated methodology.
             </p>
           </Reveal>
         </div>

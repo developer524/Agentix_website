@@ -7,7 +7,7 @@ export function Thesis() {
         <div className="grid gap-12 lg:grid-cols-[360px_1fr] lg:gap-20">
           <Reveal>
             <p className="text-[12px] uppercase tracking-[0.18em] text-mineshaft">
-              Our thesis — why now
+              Our thesis: why now
             </p>
             <h2 className="font-heading mt-5 text-3xl leading-[1.2] text-black sm:text-[38px]">
               Agents plan fluently. They cannot foresee the consequences of

@@ -26,7 +26,7 @@ export function Footer() {
           </a>
 
           <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-[#0a0e1f]/72">
-            Agentix shows you your market&apos;s next move before it happens — with the odds attached.
+            Agentix shows you your market&apos;s next move before it happens, with the odds attached.
           </p>
 
           <p className="mt-5 flex flex-wrap items-center gap-x-2 gap-y-1 text-[13px] text-[#0a0e1f]/60">

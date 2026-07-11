@@ -8,17 +8,15 @@ export function Cta() {
         <div className="mx-auto grid max-w-[1440px] items-center gap-14 lg:grid-cols-[520px_1fr]">
           <Reveal>
             <h2 className="font-heading text-4xl leading-[1.08] text-black sm:text-[52px]">
-              From confident narrator to accountable operator.
+              Ready to move faster than your market?
             </h2>
             <p className="mt-8 max-w-md text-[16px] leading-[1.65] text-black/85">
-              The next era of enterprise AI requires more than a more
-              articulate assistant. It requires an organization able to examine
-              its own future before committing to it, and to rely on automation
-              that acts as an accountable operator rather than a confident
-              narrator.
+              Agentix gives your team a live, probabilistic view of
+              what&apos;s coming, so you can commit to the right moves
+              before your competitors see them.
             </p>
-            <GlassButton href="#" variant="light" className="mt-10">
-              Talk to the team about the Agentix World Model
+            <GlassButton href="mailto:contact@agentix.pro" variant="light" className="mt-10">
+              Request a demo
             </GlassButton>
           </Reveal>
 

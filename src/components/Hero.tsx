@@ -142,7 +142,7 @@ export function Hero() {
           </p>
 
           <p className="mt-6 max-w-2xl text-pretty text-[15px] leading-relaxed text-silver sm:text-[16px]">
-            Agentix shows you your market&apos;s next move before it happens — with the odds attached — so you
+            Agentix shows you your market&apos;s next move before it happens, with the odds attached, so you
             act one step ahead instead of one step behind.
           </p>
 

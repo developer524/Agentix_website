@@ -38,7 +38,7 @@ export const LAYERS: { stage: string; title: string; body: string; image: string
   {
     stage: "Layer 2",
     title: "Scenario Engine",
-    body: "Monte Carlo and counterfactual rollouts that produce a distribution of outcomes, with calibrated confidence bands — not a single point forecast.",
+    body: "Monte Carlo and counterfactual rollouts that produce a distribution of outcomes, with calibrated confidence bands, not a single point forecast.",
     image: "/images/layers/layer-3.jpg",
   },
   {

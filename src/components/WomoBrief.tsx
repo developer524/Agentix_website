@@ -84,12 +84,12 @@ function WhatWomoIs() {
     <ChapterShell id="what-agentix-is" index={0}>
       <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
         <Reveal>
-          <p className="text-[12px] uppercase tracking-[0.18em] text-mineshaft">What Agentix is</p>
+          <p className="text-[12px] uppercase tracking-[0.18em] text-mineshaft">Product</p>
           <h2 className="font-heading mt-4 max-w-lg text-3xl leading-[1.12] text-black sm:text-[42px] dark:text-[#f5f5f7]">
-            Radar for your market — not a rear-view mirror.
+            Forward-looking intelligence, not backward-looking reports.
           </h2>
           <p className="mt-5 max-w-md text-[15px] leading-relaxed text-mineshaft">
-            A forward-running model of where your market goes next — with the odds attached.
+            A continuously running model of your market: what&apos;s shifting, what&apos;s likely, and what to do about it.
           </p>
         </Reveal>
 
@@ -116,9 +116,9 @@ function WhatWomoIs() {
       </div>
 
       <Reveal delay={120}>
-        <p className="mt-20 text-[12px] uppercase tracking-[0.18em] text-mineshaft sm:mt-28">Why it matters</p>
+        <p className="mt-20 text-[12px] uppercase tracking-[0.18em] text-mineshaft sm:mt-28">Use Cases</p>
         <h2 className="font-heading mt-4 max-w-xl text-3xl leading-[1.12] text-black sm:text-[42px] dark:text-[#f5f5f7]">
-          Timing is the entire game at scale.
+          The decisions that depend on timing.
         </h2>
       </Reveal>
 
@@ -165,9 +165,9 @@ function HowItWorks() {
         <Reveal>
           <p className="text-[12px] uppercase tracking-[0.18em] text-mineshaft">How it works</p>
           <h2 className="font-heading mt-4 text-3xl leading-[1.12] text-black sm:text-[42px] dark:text-[#f5f5f7]">
-            Three steps.
+            Three layers.
             <br />
-            Running continuously.
+            Always running.
           </h2>
           <p className="brief-formula mt-8 rounded-xl border border-black/[0.06] bg-white px-5 py-4 font-mono text-[12px] leading-relaxed text-mineshaft dark:border-white/10 dark:bg-[#1c1c1e] sm:text-[13px]">
             market state + live forces → Agentix → odds on what&apos;s next
@@ -228,9 +228,9 @@ function WhoItsFor() {
   return (
     <ChapterShell id="who-its-for" index={2} tone="muted">
       <Reveal>
-        <p className="text-[12px] uppercase tracking-[0.18em] text-mineshaft">Who it&apos;s for</p>
+        <p className="text-[12px] uppercase tracking-[0.18em] text-mineshaft">Solutions</p>
         <h2 className="font-heading mt-4 max-w-lg text-3xl leading-[1.12] text-black sm:text-[42px] dark:text-[#f5f5f7]">
-          Where being early is worth billions.
+          Built for teams where timing is everything.
         </h2>
       </Reveal>
 
