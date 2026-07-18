@@ -43,7 +43,7 @@ export function StatBand() {
             />
             <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/70 to-transparent" />
             <span className="absolute bottom-5 left-5 text-[12px] tracking-wide text-white/80">
-              The Womo Labs World Model
+              The Agentix World Model
             </span>
           </div>
         </Reveal>

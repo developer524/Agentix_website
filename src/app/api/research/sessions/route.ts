@@ -51,7 +51,7 @@ export async function POST(request: Request) {
     const isKnownDevice = knownDevices.some((entry) => entry.deviceId === deviceId);
     const maxDevices = authorization.grant?.maxDevices ?? 3;
     const maxConcurrent = authorization.grant?.maxConcurrentSessions ?? 2;
-    if (!isKnownDevice && knownDevices.length >= maxDevices) return NextResponse.json({ error: "Device limit reached. Contact Womo Labs Research to reset access." }, { status: 403 });
+    if (!isKnownDevice && knownDevices.length >= maxDevices) return NextResponse.json({ error: "Device limit reached. Contact Agentix Research to reset access." }, { status: 403 });
     if (concurrentSessions >= maxConcurrent) return NextResponse.json({ error: "Concurrent viewing limit reached. Close another viewer and try again." }, { status: 429 });
     const forwarded = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "";
     const viewSession = await prisma.researchViewSession.create({

@@ -8,7 +8,7 @@ import { Logo } from "./Logo";
 import { ThemeToggle } from "./ThemeToggle";
 
 const NAV_LINKS = [
-  { label: "Platform", href: "/how-it-works#what-womo-labs-is" },
+  { label: "Platform", href: "/how-it-works#what-agentix-is" },
   { label: "How it works", href: "/how-it-works" },
   { label: "Solutions", href: "/how-it-works#who-its-for" },
   { label: "Research", href: "/research" },
@@ -56,7 +56,7 @@ export function Header() {
         <Link href="/" className="flex shrink-0 items-center gap-2.5">
           <Logo size={30} />
           <span className="text-[17px] font-medium tracking-tight dark:text-[#f5f5f7]">
-            Womo Labs
+            Agentix
           </span>
         </Link>
 

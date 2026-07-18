@@ -38,8 +38,8 @@ export async function notifyResearchReviewers(input: { requester: string; fullNa
     from: config.from,
     to: recipients,
     subject: `Research access request from ${safeCompany}`,
-    text: `New Womo Labs Research access request\n\nName: ${input.fullName}\nEmail: ${input.requester}\nOrganization: ${safeCompany}\nRole: ${input.jobTitle}\nPublication: ${input.publication || "General research library"}\n\nResearch interest:\n${input.researchInterest}\n\nIntended use:\n${input.intendedUse}\n\nReview request ${input.requestId}: ${dashboardUrl}`,
-    html: `<div style="font-family:Arial,sans-serif;background:#f4f6f9;padding:32px;color:#0a0e1f"><div style="max-width:620px;margin:auto;background:#fff;border:1px solid #e5e7eb;border-radius:18px;padding:32px"><p style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#2563eb">Womo Labs Research · Access request</p><h1 style="font-size:26px;margin:14px 0 24px">${safe.fullName} requested publication access</h1><table style="width:100%;font-size:14px;line-height:1.6"><tr><td style="color:#64748b;width:130px">Email</td><td>${safe.requester}</td></tr><tr><td style="color:#64748b">Organization</td><td>${safe.company}</td></tr><tr><td style="color:#64748b">Role</td><td>${safe.jobTitle}</td></tr><tr><td style="color:#64748b">Publication</td><td>${safe.publication}</td></tr></table><div style="margin-top:24px;border-top:1px solid #e5e7eb;padding-top:20px"><strong>Research interest</strong><p style="color:#475569;line-height:1.65">${safe.researchInterest}</p><strong>Intended use</strong><p style="color:#475569;line-height:1.65">${safe.intendedUse}</p></div><a href="${dashboardUrl}" style="display:inline-block;margin-top:20px;background:#0a0e1f;color:#fff;text-decoration:none;padding:12px 20px;border-radius:999px">Review in Womo Labs</a></div></div>`,
+    text: `New Agentix Research access request\n\nName: ${input.fullName}\nEmail: ${input.requester}\nOrganization: ${safeCompany}\nRole: ${input.jobTitle}\nPublication: ${input.publication || "General research library"}\n\nResearch interest:\n${input.researchInterest}\n\nIntended use:\n${input.intendedUse}\n\nReview request ${input.requestId}: ${dashboardUrl}`,
+    html: `<div style="font-family:Arial,sans-serif;background:#f4f6f9;padding:32px;color:#0a0e1f"><div style="max-width:620px;margin:auto;background:#fff;border:1px solid #e5e7eb;border-radius:18px;padding:32px"><p style="font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#2563eb">Agentix Research · Access request</p><h1 style="font-size:26px;margin:14px 0 24px">${safe.fullName} requested publication access</h1><table style="width:100%;font-size:14px;line-height:1.6"><tr><td style="color:#64748b;width:130px">Email</td><td>${safe.requester}</td></tr><tr><td style="color:#64748b">Organization</td><td>${safe.company}</td></tr><tr><td style="color:#64748b">Role</td><td>${safe.jobTitle}</td></tr><tr><td style="color:#64748b">Publication</td><td>${safe.publication}</td></tr></table><div style="margin-top:24px;border-top:1px solid #e5e7eb;padding-top:20px"><strong>Research interest</strong><p style="color:#475569;line-height:1.65">${safe.researchInterest}</p><strong>Intended use</strong><p style="color:#475569;line-height:1.65">${safe.intendedUse}</p></div><a href="${dashboardUrl}" style="display:inline-block;margin-top:20px;background:#0a0e1f;color:#fff;text-decoration:none;padding:12px 20px;border-radius:999px">Review in Agentix</a></div></div>`,
   });
 }
 
@@ -50,9 +50,9 @@ export async function notifyResearchDecision(input: { email: string; approved: b
   await config.transport.sendMail({
     from: config.from,
     to: input.email,
-    subject: input.approved ? "Your Womo Labs Research access is approved" : "Update on your Womo Labs Research request",
+    subject: input.approved ? "Your Agentix Research access is approved" : "Update on your Agentix Research request",
     text: input.approved
-      ? `Your Womo Labs Research access is approved. Sign in with this email to open the secure reader: ${process.env.NEXTAUTH_URL}/login?callbackUrl=${encodeURIComponent(input.paperSlug ? `/research/papers/${input.paperSlug}` : "/research/library")}`
-      : `Your Womo Labs Research request was not approved at this time.${input.note ? `\n\nReview note: ${input.note}` : ""}`,
+      ? `Your Agentix Research access is approved. Sign in with this email to open the secure reader: ${process.env.NEXTAUTH_URL}/login?callbackUrl=${encodeURIComponent(input.paperSlug ? `/research/papers/${input.paperSlug}` : "/research/library")}`
+      : `Your Agentix Research request was not approved at this time.${input.note ? `\n\nReview note: ${input.note}` : ""}`,
   });
 }

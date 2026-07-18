@@ -20,7 +20,7 @@ const sourceSerif = Source_Serif_4({
 });
 
 export const metadata: Metadata = {
-  title: "Womo Labs | The Enterprise World Model",
+  title: "Agentix | The Enterprise World Model",
   description:
     "Grounded simulation, predictive reasoning, and governed autonomy for organizations ready to move from AI that assists to AI that decides.",
   icons: {

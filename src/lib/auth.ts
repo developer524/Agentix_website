@@ -55,12 +55,12 @@ function configuredProviders() {
           await transport.sendMail({
             to: identifier,
             from: provider.from,
-            subject: "Your secure Womo Labs sign-in link",
-            text: `Sign in to Womo Labs: ${url}\n\nThis link expires shortly and can only be used once.`,
+            subject: "Your secure Agentix sign-in link",
+            text: `Sign in to Agentix: ${url}\n\nThis link expires shortly and can only be used once.`,
             html: `
               <div style="background:#f5f5f7;padding:40px 20px;font-family:Arial,sans-serif;color:#0a0e1f">
                 <div style="max-width:520px;margin:auto;background:white;border-radius:18px;padding:36px;border:1px solid #e5e7eb">
-                  <p style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#64748b">Womo Labs secure access</p>
+                  <p style="font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#64748b">Agentix secure access</p>
                   <h1 style="font-size:28px;margin:18px 0 12px">Sign in to your workspace</h1>
                   <p style="line-height:1.6;color:#475569">Use the button below to verify your work email. The link expires shortly and can only be used once.</p>
                   <a href="${url}" style="display:inline-block;margin-top:20px;padding:13px 22px;border-radius:999px;background:#0a0e1f;color:white;text-decoration:none">Sign in securely</a>

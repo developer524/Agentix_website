@@ -51,7 +51,7 @@ export async function validateInstitutionalEmail(value: string) {
     return {
       valid: false,
       domain,
-      reason: "This organization is not yet in the Womo Labs institutional access registry.",
+      reason: "This organization is not yet in the Agentix institutional access registry.",
     };
   }
 

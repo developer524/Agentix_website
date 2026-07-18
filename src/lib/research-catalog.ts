@@ -23,7 +23,7 @@ export const RESEARCH_PUBLICATIONS: ResearchPublication[] = [
     title: "Enterprise World Models",
     subtitle: "Why intelligent systems need a structured substrate of entities, relationships, and signals to reason about enterprise state.",
     category: "Foundations",
-    authors: "Womo Labs Research",
+    authors: "Agentix Research",
     date: "July 2026",
     readingTime: "18 min read",
     preview:
@@ -65,7 +65,7 @@ export const RESEARCH_PUBLICATIONS: ResearchPublication[] = [
     title: "Continual Learning Without Catastrophic Forgetting",
     subtitle: "Methods for adapting foundation models to enterprise domains without losing prior capability.",
     category: "Learning Systems",
-    authors: "Womo Labs Research",
+    authors: "Agentix Research",
     date: "July 2026",
     readingTime: "16 min read",
     preview:
@@ -106,7 +106,7 @@ export const RESEARCH_PUBLICATIONS: ResearchPublication[] = [
     title: "From Association to Intervention",
     subtitle: "Building causal context for language models—moving from pattern retrieval to consequence reasoning.",
     category: "Causal Reasoning",
-    authors: "Womo Labs Research",
+    authors: "Agentix Research",
     date: "July 2026",
     readingTime: "20 min read",
     preview:

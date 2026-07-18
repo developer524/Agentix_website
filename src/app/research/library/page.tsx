@@ -21,7 +21,7 @@ export default async function ResearchLibraryPage() {
       <section className="border-b border-black/[0.06] bg-white py-20 dark:bg-[#080808]">
         <div className="container-x">
           <div className="flex flex-wrap items-end justify-between gap-8">
-            <div><p className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-600">Approved library</p><h1 className="mt-5 text-5xl font-semibold tracking-[-0.055em] sm:text-6xl">Womo Labs Research</h1><p className="mt-5 max-w-xl text-sm leading-7 text-black/55 dark:text-white/55">Confidential research access for {user.email}. Do not redistribute restricted materials without written permission.</p></div>
+            <div><p className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-600">Approved library</p><h1 className="mt-5 text-5xl font-semibold tracking-[-0.055em] sm:text-6xl">Agentix Research</h1><p className="mt-5 max-w-xl text-sm leading-7 text-black/55 dark:text-white/55">Confidential research access for {user.email}. Do not redistribute restricted materials without written permission.</p></div>
             <Link href="/research" className="text-sm font-medium text-black/55 hover:text-black dark:text-white/55">Access details →</Link>
           </div>
         </div>

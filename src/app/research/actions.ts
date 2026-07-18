@@ -91,7 +91,7 @@ export async function submitResearchRequest(_state: ActionState, formData: FormD
 
   revalidatePath("/research");
   revalidatePath("/admin/research");
-  return { ok: true, message: "Your request is now with the Womo Labs research team." };
+  return { ok: true, message: "Your request is now with the Agentix research team." };
 }
 
 const reviewSchema = z.object({

@@ -17,7 +17,7 @@ const ERROR_COPY: Record<string, string> = {
   AccessDenied: "Use a verified company email address to continue.",
   OAuthAccountNotLinked: "This email is already linked to another sign-in method.",
   Verification: "That sign-in link is invalid or has expired. Request a new one.",
-  Configuration: "Authentication is not configured yet. Contact the Womo Labs team.",
+  Configuration: "Authentication is not configured yet. Contact the Agentix team.",
 };
 
 export function LoginCard({ providers }: { providers: ProviderAvailability }) {
@@ -64,7 +64,7 @@ export function LoginCard({ providers }: { providers: ProviderAvailability }) {
     <section className="rounded-[28px] border border-black/[0.07] bg-white p-7 shadow-[0_28px_90px_rgba(15,23,42,0.12)] sm:p-10">
       <div className="mb-8">
         <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#2563eb]">Secure workspace</p>
-        <h1 className="mt-3 text-3xl font-semibold tracking-[-0.035em]">Sign in to Womo Labs</h1>
+        <h1 className="mt-3 text-3xl font-semibold tracking-[-0.035em]">Sign in to Agentix</h1>
         <p className="mt-3 text-sm leading-relaxed text-[#0a0e1f]/58">
           Continue with your company identity. Personal email providers are not accepted.
         </p>

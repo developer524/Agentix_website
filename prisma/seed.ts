@@ -8,7 +8,7 @@ const papers = [
     title: "Enterprise World Models",
     abstract:
       "A placeholder research brief describing how operational world models can combine causal structure, uncertainty, and governed action for enterprise decision systems.",
-    authors: "Womo Labs Research",
+    authors: "Agentix Research",
     publicationYear: 2026,
     category: "Foundations",
   },
@@ -17,7 +17,7 @@ const papers = [
     title: "Continual Learning Without Catastrophic Forgetting",
     abstract:
       "A placeholder paper on evaluation, confidence calibration, counterfactual simulation, and measurable outcomes in high-stakes organizational workflows.",
-    authors: "Womo Labs Research",
+    authors: "Agentix Research",
     publicationYear: 2026,
     category: "Learning Systems",
   },
@@ -26,7 +26,7 @@ const papers = [
     title: "From Association to Intervention",
     abstract:
       "A placeholder field guide to policy-aware agents, approval boundaries, auditability, and safe escalation paths for enterprise autonomy.",
-    authors: "Womo Labs Research",
+    authors: "Agentix Research",
     publicationYear: 2026,
     category: "Causal Reasoning",
   },

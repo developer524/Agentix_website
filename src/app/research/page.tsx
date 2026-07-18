@@ -24,7 +24,7 @@ export default async function ResearchPage() {
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_75%_15%,rgba(37,99,235,0.16),transparent_28%),radial-gradient(circle_at_10%_80%,rgba(14,165,233,0.08),transparent_30%)]" />
         <div className="container-x relative py-24 sm:py-32 lg:py-40">
           <div className="max-w-4xl">
-            <p className="font-mono text-[10px] uppercase tracking-[0.34em] text-sky-300/75">Womo Labs Research</p>
+            <p className="font-mono text-[10px] uppercase tracking-[0.34em] text-sky-300/75">Agentix Research</p>
             <h1 className="mt-7 max-w-5xl text-5xl font-medium tracking-[-0.055em] sm:text-7xl lg:text-[88px]">Research for systems that decide.</h1>
             <p className="mt-7 max-w-2xl font-mono text-[11px] uppercase leading-6 tracking-[0.18em] text-white/38">Technical papers, methods, and field notes for qualified partners and approved research collaborators.</p>
             <div className="mt-10 flex flex-wrap items-center gap-4">
@@ -33,7 +33,7 @@ export default async function ResearchPage() {
               ) : (
                 <Link href="/research/request" className="inline-flex h-12 items-center rounded-full bg-white px-6 text-sm font-semibold text-[#06101c]">Request full access →</Link>
               )}
-              <span className="text-sm text-white/40">Requests are reviewed privately by Womo Labs Research Team.</span>
+              <span className="text-sm text-white/40">Requests are reviewed privately by Agentix Research Team.</span>
             </div>
           </div>
         </div>

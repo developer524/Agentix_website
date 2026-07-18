@@ -6,7 +6,7 @@ export function ResearchPaperCard({ publication, hasAccess }: { publication: Res
     <article className="group relative min-h-[440px] overflow-hidden border border-white/10 bg-[#f1eee9] text-[#181818] transition duration-500 hover:-translate-y-1 hover:shadow-[0_28px_80px_rgba(0,0,0,0.35)] sm:min-h-[490px]">
       <div className="p-7 sm:p-10 lg:p-12">
         <div className="flex items-center justify-between border-b border-black/15 pb-4 font-mono text-[9px] uppercase tracking-[0.2em] text-black/45">
-          <span>Womo Labs&nbsp; | &nbsp;Research</span><span>{publication.number}</span>
+          <span>Agentix&nbsp; | &nbsp;Research</span><span>{publication.number}</span>
         </div>
         <div className="max-w-[720px] pt-7">
           <p className="font-mono text-[9px] uppercase tracking-[0.18em] text-blue-700/70">{publication.category}</p>
@@ -30,7 +30,7 @@ export function ResearchPaperCard({ publication, hasAccess }: { publication: Res
         )}
       </Link>
 
-      <div className="pointer-events-none absolute bottom-5 left-7 font-mono text-[8px] uppercase tracking-[0.18em] text-black/20 sm:left-10">Womo Labs confidential research</div>
+      <div className="pointer-events-none absolute bottom-5 left-7 font-mono text-[8px] uppercase tracking-[0.18em] text-black/20 sm:left-10">Agentix confidential research</div>
     </article>
   );
 }

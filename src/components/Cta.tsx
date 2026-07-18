@@ -11,7 +11,7 @@ export function Cta() {
               Ready to move faster than your market?
             </h2>
             <p className="mt-8 max-w-md text-[16px] leading-[1.65] text-black/85">
-              Womo Labs gives your team a live, probabilistic view of
+              Agentix gives your team a live, probabilistic view of
               what&apos;s coming, so you can commit to the right moves
               before your competitors see them.
             </p>

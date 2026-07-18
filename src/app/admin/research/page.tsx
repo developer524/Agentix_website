@@ -67,7 +67,7 @@ export default async function ResearchAdminPage() {
       </section>
 
       <section className="container-x border-t border-black/[0.07] py-12">
-        <SectionHeading eyebrow="Identity records" title="People with Womo Labs accounts" />
+        <SectionHeading eyebrow="Identity records" title="People with Agentix accounts" />
         <div className="mt-6 overflow-x-auto rounded-2xl border border-black/[0.07] bg-white"><table className="w-full min-w-[820px] text-left text-sm"><thead className="border-b border-black/[0.07] bg-black/[0.02] text-[10px] uppercase tracking-wider text-black/40"><tr><th className="px-5 py-4">Person</th><th className="px-5 py-4">Organization</th><th className="px-5 py-4">Last login</th><th className="px-5 py-4">Paper grants</th><th className="px-5 py-4">Sessions</th><th className="px-5 py-4">Events</th></tr></thead><tbody>{users.map((user) => <tr key={user.id} className="border-b border-black/[0.05] last:border-0"><td className="px-5 py-4"><p className="font-medium">{user.name || "Unnamed user"}</p><p className="mt-1 text-xs text-black/45">{user.email}</p></td><td className="px-5 py-4 font-mono text-xs text-black/55">{user.companyDomain || "—"}</td><td className="px-5 py-4 text-xs text-black/55">{user.lastLoginAt?.toLocaleString() || "Not recorded"}</td><td className="px-5 py-4">{user._count.researchGrants}</td><td className="px-5 py-4">{user._count.viewSessions}</td><td className="px-5 py-4">{user._count.researchEvents}</td></tr>)}</tbody></table></div>
       </section>
 
