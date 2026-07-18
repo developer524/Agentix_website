@@ -1,0 +1,4 @@
+export const RESEARCH_TERMS_VERSION = "2026-07-12";
+export const RESEARCH_ACCESS_DAYS = 7;
+export const RESEARCH_MAX_DEVICES = 3;
+export const RESEARCH_MAX_CONCURRENT_SESSIONS = 2;

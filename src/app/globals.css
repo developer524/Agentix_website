@@ -803,3 +803,11 @@ main > .stack-card:first-of-type,
   border-color: rgba(255, 255, 255, 0.12);
   color: #f5f5f7;
 }
+
+/* Approved research is view-only. This removes the document from normal print
+   output; personalized watermarks remain the primary redistribution deterrent. */
+@media print {
+  body {
+    display: none !important;
+  }
+}

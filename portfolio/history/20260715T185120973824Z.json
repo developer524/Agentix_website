@@ -1,0 +1,127 @@
+{
+  "version": "portfolio_v1",
+  "ingested_at": "2026-07-15T00:25:28.304631+00:00",
+  "row_count": 12,
+  "rows": [
+    {
+      "row_id": 0,
+      "ticker": "NVDA",
+      "sector": "semis",
+      "notional_usd": 4200000.0,
+      "delta": 0.62,
+      "vega": 18500.0,
+      "beta": 1.8,
+      "currency": "USD"
+    },
+    {
+      "row_id": 1,
+      "ticker": "TSM",
+      "sector": "semis",
+      "notional_usd": 3100000.0,
+      "delta": 0.58,
+      "vega": 14200.0,
+      "beta": 1.6,
+      "currency": "USD"
+    },
+    {
+      "row_id": 2,
+      "ticker": "AVGO",
+      "sector": "semis",
+      "notional_usd": 1800000.0,
+      "delta": 0.55,
+      "vega": 9800.0,
+      "beta": 1.5,
+      "currency": "USD"
+    },
+    {
+      "row_id": 3,
+      "ticker": "AMD",
+      "sector": "semis",
+      "notional_usd": 1200000.0,
+      "delta": 0.61,
+      "vega": 7400.0,
+      "beta": 1.9,
+      "currency": "USD"
+    },
+    {
+      "row_id": 4,
+      "ticker": "MSFT",
+      "sector": "software",
+      "notional_usd": 2600000.0,
+      "delta": 0.48,
+      "vega": 11200.0,
+      "beta": 1.1,
+      "currency": "USD"
+    },
+    {
+      "row_id": 5,
+      "ticker": "GOOGL",
+      "sector": "software",
+      "notional_usd": 1900000.0,
+      "delta": 0.45,
+      "vega": 8600.0,
+      "beta": 1.05,
+      "currency": "USD"
+    },
+    {
+      "row_id": 6,
+      "ticker": "XLE",
+      "sector": "energy_etf",
+      "notional_usd": -2200000.0,
+      "delta": -0.42,
+      "vega": -6100.0,
+      "beta": 0.9,
+      "currency": "USD"
+    },
+    {
+      "row_id": 7,
+      "ticker": "CL=F",
+      "sector": "oil_future",
+      "notional_usd": 1400000.0,
+      "delta": 0.71,
+      "vega": 4800.0,
+      "beta": 0.7,
+      "currency": "USD"
+    },
+    {
+      "row_id": 8,
+      "ticker": "TLT",
+      "sector": "rates_etf",
+      "notional_usd": -1600000.0,
+      "delta": -0.38,
+      "vega": -5200.0,
+      "beta": -0.4,
+      "currency": "USD"
+    },
+    {
+      "row_id": 9,
+      "ticker": "GLD",
+      "sector": "gold_etf",
+      "notional_usd": 900000.0,
+      "delta": 0.33,
+      "vega": 2100.0,
+      "beta": 0.05,
+      "currency": "USD"
+    },
+    {
+      "row_id": 10,
+      "ticker": "EWT",
+      "sector": "taiwan_etf",
+      "notional_usd": -1100000.0,
+      "delta": -0.51,
+      "vega": -3800.0,
+      "beta": 1.2,
+      "currency": "USD"
+    },
+    {
+      "row_id": 11,
+      "ticker": "VIX_CALL_JAN",
+      "sector": "vol_hedge",
+      "notional_usd": 350000.0,
+      "delta": 0.12,
+      "vega": 9200.0,
+      "beta": -2.1,
+      "currency": "USD"
+    }
+  ]
+}

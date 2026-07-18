@@ -11,7 +11,7 @@ const COMPANY_LINKS = [
 ];
 
 const LEGAL_LINKS = [
-  { label: "Privacy", href: "#" },
+  { label: "Privacy", href: "/privacy" },
   { label: "Terms", href: "#" },
 ];
 
@@ -20,23 +20,23 @@ export function Footer() {
     <footer className="footer-gradient relative z-[5] pt-16 pb-10 text-[#0a0e1f] sm:pt-20">
       <div className="container-x">
         <div className="border-b border-[#0a0e1f]/10 pb-12">
-          <a href="#" className="inline-flex items-center gap-2.5" aria-label="Agentix home">
+          <a href="#" className="inline-flex items-center gap-2.5" aria-label="Womo Labs home">
             <Logo size={32} />
-            <span className="text-[17px] font-medium tracking-tight">Agentix</span>
+            <span className="text-[17px] font-medium tracking-tight">Womo Labs</span>
           </a>
 
           <p className="mt-5 max-w-xl text-[15px] leading-relaxed text-[#0a0e1f]/72">
-            Agentix shows you your market&apos;s next move before it happens, with the odds attached.
+            Womo Labs shows you your market&apos;s next move before it happens, with the odds attached.
           </p>
 
           <p className="mt-5 flex flex-wrap items-center gap-x-2 gap-y-1 text-[13px] text-[#0a0e1f]/60">
-            <a href="mailto:hello@agentix.ai" className="text-[#0a0e1f]/85 transition-opacity hover:opacity-70">
-              hello@agentix.ai
+            <a href="mailto:hello@agentix.pro" className="text-[#0a0e1f]/85 transition-opacity hover:opacity-70">
+              hello@agentix.pro
             </a>
             <span className="text-[#0a0e1f]/25" aria-hidden>
               ·
             </span>
-            <a href="mailto:hello@agentix.ai" className="text-[#0a0e1f]/85 transition-opacity hover:opacity-70">
+            <a href="mailto:hello@agentix.pro" className="text-[#0a0e1f]/85 transition-opacity hover:opacity-70">
               Request briefing
             </a>
             <span className="text-[#0a0e1f]/25" aria-hidden>
@@ -64,7 +64,7 @@ export function Footer() {
           </a>
 
           <p className="text-[12px] text-[#0a0e1f]/50">
-            © {new Date().getFullYear()} Agentix, Inc.
+            © {new Date().getFullYear()} Womo Labs, Inc.
           </p>
         </div>
       </div>

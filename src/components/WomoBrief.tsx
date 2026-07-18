@@ -81,7 +81,7 @@ function WhatWomoIs() {
   const loop = [...cards, ...cards];
 
   return (
-    <ChapterShell id="what-agentix-is" index={0}>
+    <ChapterShell id="what-womo-labs-is" index={0}>
       <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
         <Reveal>
           <p className="text-[12px] uppercase tracking-[0.18em] text-mineshaft">Product</p>
@@ -108,7 +108,7 @@ function WhatWomoIs() {
               src="/images/orbit/satellite.jpg"
               alt="Satellite view representing forward signal coverage"
               sublabel="Tomorrow"
-              label="Agentix shows what's coming"
+              label="Womo Labs shows what's coming"
               dim="medium"
             />
           </Reveal>
@@ -170,7 +170,7 @@ function HowItWorks() {
             Always running.
           </h2>
           <p className="brief-formula mt-8 rounded-xl border border-black/[0.06] bg-white px-5 py-4 font-mono text-[12px] leading-relaxed text-mineshaft dark:border-white/10 dark:bg-[#1c1c1e] sm:text-[13px]">
-            market state + live forces → Agentix → odds on what&apos;s next
+            market state + live forces → Womo Labs → odds on what&apos;s next
           </p>
         </Reveal>
 

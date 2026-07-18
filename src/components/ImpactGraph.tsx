@@ -130,7 +130,7 @@ export function ImpactGraph() {
 
               <div className="mt-8 flex flex-col items-center gap-2 text-center lg:items-start lg:text-left">
                 <h3 className="font-sf text-3xl font-bold tracking-tight sm:text-4xl">
-                  <span className="text-aurora">Agentix</span>
+                  <span className="text-aurora">Womo Labs</span>
                 </h3>
                 <p className="font-heading flex min-h-[1.35em] items-baseline justify-center text-xl sm:text-2xl lg:justify-start">
                   <GreenRotatingWord />

@@ -1,19 +1,21 @@
 "use client";
 
 import Link from "next/link";
+import { signOut, useSession } from "next-auth/react";
 import { useEffect, useRef, useState } from "react";
 import { GlassButton } from "./GlassButton";
 import { Logo } from "./Logo";
 import { ThemeToggle } from "./ThemeToggle";
 
 const NAV_LINKS = [
-  { label: "Platform", href: "/how-it-works#what-agentix-is" },
+  { label: "Platform", href: "/how-it-works#what-womo-labs-is" },
   { label: "How it works", href: "/how-it-works" },
   { label: "Solutions", href: "/how-it-works#who-its-for" },
-  { label: "Proof", href: "/#resources" },
+  { label: "Research", href: "/research" },
 ];
 
 export function Header() {
+  const { data: session, status } = useSession();
   const [menuOpen, setMenuOpen] = useState(false);
   const [visible, setVisible] = useState(true);
   const lastY = useRef(0);
@@ -54,7 +56,7 @@ export function Header() {
         <Link href="/" className="flex shrink-0 items-center gap-2.5">
           <Logo size={30} />
           <span className="text-[17px] font-medium tracking-tight dark:text-[#f5f5f7]">
-            Agentix
+            Womo Labs
           </span>
         </Link>
 
@@ -72,10 +74,17 @@ export function Header() {
 
         <div className="hidden items-center gap-3 md:flex">
           <ThemeToggle />
-          <GlassButton href="/login" variant="ghost" showArrow={false}>
-            Log in
-          </GlassButton>
-          <GlassButton href="mailto:hello@agentix.ai" variant="light">
+          {status !== "loading" && (session ? (
+            <button type="button" onClick={() => signOut({ callbackUrl: "/" })} className="px-2 text-[13px] font-medium text-black/65 transition hover:text-black dark:text-white/70 dark:hover:text-white">
+              Sign out
+            </button>
+          ) : (
+            <GlassButton href="/login" variant="ghost" showArrow={false}>Log in</GlassButton>
+          ))}
+          {session?.user.role === "ADMIN" && (
+            <GlassButton href="/admin/research" variant="ghost" showArrow={false}>Admin</GlassButton>
+          )}
+          <GlassButton href="mailto:hello@agentix.pro" variant="light">
             Request a briefing
           </GlassButton>
         </div>
@@ -114,7 +123,12 @@ export function Header() {
                 {link.label}
               </Link>
             ))}
-            <GlassButton href="mailto:hello@agentix.ai" variant="light" className="mt-2 w-fit">
+            {session ? (
+              <button type="button" onClick={() => signOut({ callbackUrl: "/" })} className="w-fit text-base dark:text-[#f5f5f7]">Sign out</button>
+            ) : (
+              <Link href="/login" onClick={() => setMenuOpen(false)} className="text-base dark:text-[#f5f5f7]">Log in</Link>
+            )}
+            <GlassButton href="mailto:hello@agentix.pro" variant="light" className="mt-2 w-fit">
               Request a briefing
             </GlassButton>
           </nav>

@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 
-const TEXT = "Agentix.";
+const TEXT = "Womo Labs.";
 // index range of the middle "n" (Age[n]tix.) used as the dive target
 const O_START = 3;
 const O_END = 4;
@@ -283,7 +283,7 @@ export function ZoomReveal() {
             className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center gap-6 px-6 text-center opacity-0"
           >
             <span className="font-sf text-lg font-semibold tracking-[0.08em] text-white/85 sm:text-xl lg:text-2xl">
-              AGENTIX
+              WOMO LABS
             </span>
             <h2 className="text-aurora font-sf pb-2 text-5xl font-bold leading-[1.06] sm:text-7xl lg:text-[92px]">
               Winning Outcomes.

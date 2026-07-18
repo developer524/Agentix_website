@@ -1,0 +1,145 @@
+{
+  "packet_version": 1,
+  "session_id": "cac06bdb65234e508b515946ff9e5b98",
+  "machine_fingerprint": "cac69419ac9bce67e58c99cfb41faf8c096a2c8d8dd5db992d8bd72fa7f82a93",
+  "license_id": "lic_37ceabaed4704d02bc823f55",
+  "cio_name": "Demo Mac (Sanjay)",
+  "started_at": "2026-07-15T00:48:31.477077+00:00",
+  "ended_at": "2026-07-15T01:13:01.131895+00:00",
+  "airplane_mode_windows": [
+    {
+      "entered_at": "2026-07-15T00:52:31.509508+00:00",
+      "exit_at": "2026-07-15T00:53:52.173733+00:00",
+      "source": "network"
+    },
+    {
+      "entered_at": "2026-07-15T00:54:51.787740+00:00",
+      "exit_at": "2026-07-15T00:59:44.871292+00:00",
+      "source": "network"
+    },
+    {
+      "entered_at": "2026-07-15T01:01:20.567792+00:00",
+      "exit_at": "2026-07-15T01:03:11.295510+00:00",
+      "source": "network"
+    },
+    {
+      "entered_at": "2026-07-15T01:10:17.149562+00:00",
+      "exit_at": "2026-07-15T01:12:31.904154+00:00",
+      "source": "network"
+    }
+  ],
+  "questions": [
+    {
+      "ts": "2026-07-15T00:50:24.566151+00:00",
+      "tier": "basic",
+      "prompt_sha256": "92bb6ad25cf3c757fe81c054bc5c3bfffb0b50b982643995a7213fac742f90af",
+      "retrieved_chunk_hashes": [
+        "57eb14a4dab014c3cf49a79f4288fa308db3e8ea8138de260974fcc7bc83fb34",
+        "fb1f0bc101cfcf6dbb6ada7bcad2da739a20ccad75e90c790baccd97ae036840",
+        "8e0c12c175df0ceedcbb60df220cba148e0ca860741e26454fb23648296897c1",
+        "5770330b4d1afc1f2a7f7eb14f69fa378f7de1a040278555171e7b8a7c3716e4",
+        "8d809ae8e4387a3878d7ada793c3c647a72b81834183077e9b0e1b451fbe03fd",
+        "3e4cf7baa19b4599e545c942c83859a5a0fc2f15abaf31ed6f081f18e1bf4953",
+        "d559b5565fabdbdc096e81e966486db9c15124018ba9fa3185d3390a12b0aa7b",
+        "a272b0b48e423927ad7e185ff6c27a7a4be4caa48556c49ec8a9151d83d9bca5",
+        "5401ddb4d2cd7d4e5f64e0311c708a5aa3102ba8c71aa1c5158f113bd8dfccab",
+        "f4aea399cb60de1cfc4a5b2c90122385a44e3d092245c840023ad76a12993040",
+        "943aa202068393523778f9377113122bb91ef6a370229a437a4da13769e15c7f",
+        "f9be7baef8ea169087f13a7963e91e1d6bdb5fcfeee0d1430f70b9fc35402f3f",
+        "a13ae177c21715e7d86d2bd37ce4956636ff30d44b4f739cf1c324838be93a15",
+        "b32a2d1b20c1901dc95a780705197aefdfffff902b8118fc7aaed9d11f6da599",
+        "bc83541fc254194e1fba3294ecdf0a796d158d5c7b22078fdb4955297b70fe4b",
+        "b9438cab73010631a4fa503d74135de176f6354541447a993d376986d526c60d",
+        "73bb509500bf339df92952c645a8951f06b56eeca8c565ad4de624d43500a5dd",
+        "eaba6fd8935132cf875cfee71138824e5ba48c648994a1157c0815db28404ff8",
+        "6f2819d9aa5f54b877230a566e0785dd2575379771494534e7e8797c6403acb3"
+      ],
+      "model_id": "Agentix Local Model",
+      "answer_sha256": "9688ae3ed4473d17b106884ec33130a9e99348723cbeabf6dc0bdbbddf8d2361",
+      "egress": [],
+      "model_weights_sha256": "65b8fcd92af6b4fefa935c625d1ac27ea29dcb6ee14589c55a8f115ceaaa1423",
+      "tokenizer_sha256": "65b8fcd92af6b4fefa935c625d1ac27ea29dcb6ee14589c55a8f115ceaaa1423"
+    },
+    {
+      "ts": "2026-07-15T00:51:43.003784+00:00",
+      "tier": "pro",
+      "prompt_sha256": "7912275153ccf7e260fe493a856d998d87d3edd22022e5516a94e8ae96c520c2",
+      "retrieved_chunk_hashes": [
+        "57eb14a4dab014c3cf49a79f4288fa308db3e8ea8138de260974fcc7bc83fb34",
+        "8e0c12c175df0ceedcbb60df220cba148e0ca860741e26454fb23648296897c1",
+        "d559b5565fabdbdc096e81e966486db9c15124018ba9fa3185d3390a12b0aa7b",
+        "a272b0b48e423927ad7e185ff6c27a7a4be4caa48556c49ec8a9151d83d9bca5",
+        "d85195e913118f3053f972de2a9733acd6434d639928699f01eca24044f8e538",
+        "a13ae177c21715e7d86d2bd37ce4956636ff30d44b4f739cf1c324838be93a15",
+        "b2a80dbaf6ba854731d17783fc0c6c1c755643f9f841730adf8a84971b24f611",
+        "9bba8d1f8519734371cb8965f49ed455a5b1330b3915101ad838310231c02bb8",
+        "71051145c5dd208b316f9157f89fc90ca983869869ba31b52d85d13c76b71957",
+        "fdd66baa57f0c51a0bb691992cdbd779d69d83b40dd63c2e69550838f5acd76a",
+        "e0fa78b441c5c7e62115f572a483b8956e7732efd8bd0e2e539be857c0ee5177",
+        "fb1f0bc101cfcf6dbb6ada7bcad2da739a20ccad75e90c790baccd97ae036840",
+        "bc83541fc254194e1fba3294ecdf0a796d158d5c7b22078fdb4955297b70fe4b",
+        "943aa202068393523778f9377113122bb91ef6a370229a437a4da13769e15c7f",
+        "22db968ddef9d9a1a191abecc255eeb9fed5b597bb383d692dbc709d21c1d3e0",
+        "3a0e51c0f36d6d00fc45b4ef6646910a8afc4265d47315dfd833e21ae890f903",
+        "9a0ca5d7a24d2754c2e87fd5c7fc9645583e8c9f7184de15e4c7a35c95d7593f"
+      ],
+      "model_id": "Agentix Local Model",
+      "answer_sha256": "3d18c2251ba9eb2d5a739a417ad959fcf40f6e818e386c47bee211994a182bc6",
+      "egress": [
+        {
+          "seq": 4,
+          "ts": "2026-07-15T00:51:08.942069+00:00",
+          "dest": "/connector-ask-pro",
+          "bytes": 120,
+          "kind": "query",
+          "payload_sha256": "6e5534d793b87c3d203c540087a55b265cd9609bcdf468fb36ffe6d20148c898",
+          "scrubber_diff": "no change"
+        }
+      ],
+      "model_weights_sha256": "65b8fcd92af6b4fefa935c625d1ac27ea29dcb6ee14589c55a8f115ceaaa1423",
+      "tokenizer_sha256": "65b8fcd92af6b4fefa935c625d1ac27ea29dcb6ee14589c55a8f115ceaaa1423"
+    },
+    {
+      "ts": "2026-07-15T01:11:48.385064+00:00",
+      "tier": "basic",
+      "prompt_sha256": "7912275153ccf7e260fe493a856d998d87d3edd22022e5516a94e8ae96c520c2",
+      "retrieved_chunk_hashes": [
+        "57eb14a4dab014c3cf49a79f4288fa308db3e8ea8138de260974fcc7bc83fb34",
+        "8e0c12c175df0ceedcbb60df220cba148e0ca860741e26454fb23648296897c1",
+        "d559b5565fabdbdc096e81e966486db9c15124018ba9fa3185d3390a12b0aa7b",
+        "a272b0b48e423927ad7e185ff6c27a7a4be4caa48556c49ec8a9151d83d9bca5",
+        "d85195e913118f3053f972de2a9733acd6434d639928699f01eca24044f8e538",
+        "a13ae177c21715e7d86d2bd37ce4956636ff30d44b4f739cf1c324838be93a15",
+        "b2a80dbaf6ba854731d17783fc0c6c1c755643f9f841730adf8a84971b24f611",
+        "9bba8d1f8519734371cb8965f49ed455a5b1330b3915101ad838310231c02bb8",
+        "71051145c5dd208b316f9157f89fc90ca983869869ba31b52d85d13c76b71957",
+        "fdd66baa57f0c51a0bb691992cdbd779d69d83b40dd63c2e69550838f5acd76a",
+        "e0fa78b441c5c7e62115f572a483b8956e7732efd8bd0e2e539be857c0ee5177",
+        "fb1f0bc101cfcf6dbb6ada7bcad2da739a20ccad75e90c790baccd97ae036840",
+        "bc83541fc254194e1fba3294ecdf0a796d158d5c7b22078fdb4955297b70fe4b",
+        "943aa202068393523778f9377113122bb91ef6a370229a437a4da13769e15c7f",
+        "22db968ddef9d9a1a191abecc255eeb9fed5b597bb383d692dbc709d21c1d3e0",
+        "3a0e51c0f36d6d00fc45b4ef6646910a8afc4265d47315dfd833e21ae890f903",
+        "9a0ca5d7a24d2754c2e87fd5c7fc9645583e8c9f7184de15e4c7a35c95d7593f"
+      ],
+      "model_id": "Agentix Local Model",
+      "answer_sha256": "3d18c2251ba9eb2d5a739a417ad959fcf40f6e818e386c47bee211994a182bc6",
+      "egress": [],
+      "model_weights_sha256": "65b8fcd92af6b4fefa935c625d1ac27ea29dcb6ee14589c55a8f115ceaaa1423",
+      "tokenizer_sha256": "65b8fcd92af6b4fefa935c625d1ac27ea29dcb6ee14589c55a8f115ceaaa1423"
+    }
+  ],
+  "egress_ledger": [
+    {
+      "seq": 4,
+      "ts": "2026-07-15T00:51:08.942069+00:00",
+      "dest": "/connector-ask-pro",
+      "bytes": 120,
+      "kind": "query",
+      "payload_sha256": "6e5534d793b87c3d203c540087a55b265cd9609bcdf468fb36ffe6d20148c898",
+      "scrubber_diff": "no change"
+    }
+  ],
+  "portfolio_snapshot_sha256": "1c402141688ebba6f706a84240a98b57615e61b901024ec691d31ec74223f953",
+  "receipt_signature": "1b0ad4a796263c9fdf01b05eb45a98e13830247680321acc440fdd2bb1fe12cb"
+}
